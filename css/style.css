@@ -467,3 +467,41 @@ img{
     border-radius: 20px;
     font-size: var(--font-size-small);
 }
+
+/* COLORS - PRIS OG KØBSKNAP */
+
+.purchase {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--taupe);
+    margin-top: 20px;
+    padding-top: 15px;
+}
+
+/* COLORS - KØBSINFORMATION */
+
+.purchase-info p {
+    font-size: var(--font-size-small);
+}
+
+.purchase-info h3 {
+    font-size: var(--font-size-xl);
+}
+
+/* COLORS - KØBSKNAP */
+
+.purchase-button {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 15px 70px;
+    border: none;
+    border-radius: 8px;
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    cursor: pointer;
+}
+
+.purchase-button:hover {
+    background-color: var(--secondary-color);
+}
