@@ -9,6 +9,7 @@ colorOptions.forEach(function(option) {
         document.querySelector(".selected").classList.remove("selected");
 
         option.classList.add("selected");
+        option.appendChild(document.querySelector(".selected-label"));
         const colorName = option.querySelector("p").textContent;
 
     document.querySelector("#selected-color").textContent = "Selected color: " + colorName;
