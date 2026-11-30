@@ -442,3 +442,13 @@ img{
     border-radius: 3px;
     display: block;
 }
+
+/* COLORS - VALGT PRODUKTFARVE */
+
+.color-option.selected img {
+    outline: 2px solid var(--primary-color);
+}
+
+.color-option.selected p {
+    font-weight: var(--font-weight-bold);
+}
