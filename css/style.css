@@ -395,3 +395,15 @@ img{
     width: auto;
 }
 
+.colors {
+    background-color: var(--background-color);
+    padding: 60px 5%;
+    color: var(--secondary-color);
+}
+
+/* COLORS - OVERSKRIFT */
+.colors h2 {
+    font-family: var(--font-heading);
+    font-size: 44px;
+    font-weight: var(--font-weight-normal);
+}
