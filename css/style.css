@@ -396,7 +396,7 @@ img{
 }
 
 .colors {
-    background-color: var(--background-color);
+    background-color: var(--light-sand);
     padding: 60px 5%;
     color: var(--secondary-color);
 }
@@ -406,4 +406,12 @@ img{
     font-family: var(--font-heading);
     font-size: 44px;
     font-weight: var(--font-weight-normal);
+}
+
+/* COLORS - UNDEROVERSKRIFT */
+
+.colors > p {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-medium);
+    margin-bottom: 25px;
 }
