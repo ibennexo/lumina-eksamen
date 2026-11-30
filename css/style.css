@@ -429,6 +429,7 @@ img{
     flex: 1;
     min-width: 0;
     text-align: center;
+    position: relative;
 }
 
 /* COLORS - PRODUKTBILLEDER */
@@ -451,4 +452,18 @@ img{
 
 .color-option.selected p {
     font-weight: var(--font-weight-bold);
+}
+
+/* COLORS - SELECTED MÆRKE */
+
+.selected-label {
+    position: absolute;
+    bottom: 45px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 5px 25px;
+    border-radius: 20px;
+    font-size: var(--font-size-small);
 }
