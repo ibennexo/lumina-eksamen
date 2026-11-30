@@ -415,3 +415,26 @@ img{
     font-size: var(--font-size-medium);
     margin-bottom: 25px;
 }
+
+/* COLORS - PLACERING AF FARVEVALG */
+
+.color-options {
+    display: flex;
+    gap: 30px;
+}
+
+/* COLORS - DE ENKELTE FARVEVALG */
+
+.color-option {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+
+/* COLORS - PRODUKTBILLEDER */
+
+.color-option img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
