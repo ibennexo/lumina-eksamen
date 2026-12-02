@@ -569,3 +569,22 @@ img{
     object-fit: contain;
     display: block;
 }
+
+/* MOOD - VALGT LYSSTEMNING */
+
+.mood-option.mood-selected img {
+    outline: 3px solid var(--primary-color);
+    border-radius: 50%;
+}
+
+/* MOOD - SELECTED MÆRKE */
+
+.mood-selected-label {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 3px 15px;
+    border-radius: 20px;
+    font-size: var(--font-size-small);
+    margin-top: 15px;
+}
