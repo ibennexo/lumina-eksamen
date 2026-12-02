@@ -505,3 +505,28 @@ img{
 .purchase-button:hover {
     background-color: var(--secondary-color);
 }
+
+/* SET THE MOOD - OVERORDNET LAYOUT */
+
+.mood {
+    background-color: var(--background-color);
+    padding: 80px 7%;
+    color: var(--secondary-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+/* MOOD - VENSTRE SIDE */
+
+.mood-text {
+    width: 50%;
+}
+
+/* MOOD - PRODUKTBILLEDE */
+
+.mood-product {
+    width: 35%;
+    height: auto;
+}
