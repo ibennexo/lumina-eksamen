@@ -545,3 +545,27 @@ img{
     font-weight: 300;
     margin-bottom: 30px;
 }
+
+/* MOOD - PLACERING AF LYSVALG */
+
+.mood-options {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+/* MOOD - DE ENKELTE LYSVALG */
+
+.mood-option {
+    text-align: center;
+    cursor: pointer;
+}
+
+/* MOOD - LYSBILLEDER */
+
+.mood-option img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    display: block;
+}
