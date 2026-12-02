@@ -530,3 +530,18 @@ img{
     width: 35%;
     height: auto;
 }
+/* MOOD - OVERSKRIFT */
+
+.mood-text h2 {
+    font-family: var(--font-heading);
+    font-size: 44px;
+    font-weight: var(--font-weight-normal);
+}
+
+/* MOOD - UNDEROVERSKRIFT */
+
+.mood-text > p {
+    font-size: var(--font-size-medium);
+    font-weight: 300;
+    margin-bottom: 30px;
+}
