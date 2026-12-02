@@ -30,6 +30,9 @@ moodOptions.forEach(function(option) {
         option.classList.add("mood-selected");
 
         option.appendChild(document.querySelector(".mood-selected-label"));
+        const moodName = option.querySelector("p").textContent.toLowerCase();
+
+document.querySelector(".mood-product").src = "img/speaker-" + moodName + ".png";
 
     });
 
