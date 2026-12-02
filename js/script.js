@@ -16,3 +16,21 @@ colorOptions.forEach(function(option) {
     });
 
 });
+
+/* MOOD - VALG AF LYSSTEMNING */
+
+const moodOptions = document.querySelectorAll(".mood-option");
+
+moodOptions.forEach(function(option) {
+
+    option.addEventListener("click", function() {
+
+        document.querySelector(".mood-selected").classList.remove("mood-selected");
+
+        option.classList.add("mood-selected");
+
+        option.appendChild(document.querySelector(".mood-selected-label"));
+
+    });
+
+});
