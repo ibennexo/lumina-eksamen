@@ -613,3 +613,21 @@ img{
 .app-text {
     width: 45%;
 }
+
+/* APP - OVERSKRIFT */
+
+.app-text h2 {
+    font-family: var(--font-heading);
+    font-size: 44px;
+    font-weight: var(--font-weight-normal);
+    margin-bottom: 35px;
+}
+
+/* APP - BRØDTEKST */
+
+.app-text > p {
+    font-size: var(--font-size-medium);
+    font-weight: 300;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
