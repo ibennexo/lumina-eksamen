@@ -663,3 +663,24 @@ img{
     font-size: var(--font-size-base);
     font-weight: 300;
 }
+
+/* APP - CTA KNAP */
+
+.app-button {
+    background-color: var(--primary-color);
+    color: var(--white);
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-bold);
+    border: none;
+    border-radius: 20px;
+    padding: 15px 30px;
+    width: 85%;
+    cursor: pointer;
+}
+
+/* APP - HOVER EFFEKT */
+
+.app-button:hover {
+    background-color: var(--secondary-color);
+}
