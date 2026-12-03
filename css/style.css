@@ -703,3 +703,33 @@ img{
     font-size: 20px;
     font-weight: var(--font-weight-bold);
 }
+/* FOOTER - NAVIGATION */
+
+.footer-links {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-links a {
+    color: var(--secondary-color);
+    font-size: var(--font-size-small);
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: var(--primary-color);
+}
+
+/* FOOTER - SOCIALE MEDIER */
+
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-socials img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
