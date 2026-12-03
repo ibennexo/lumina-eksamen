@@ -588,3 +588,28 @@ img{
     font-size: var(--font-size-small);
     margin-top: 15px;
 }
+
+/* APP - OVERORDNET LAYOUT */
+
+.app {
+    background-color: var(--light-beige);
+    color: var(--secondary-color);
+    padding: 80px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px;
+}
+
+/* APP - BILLEDE */
+
+.app-image {
+    width: 40%;
+    height: auto;
+}
+
+/* APP - TEKSTINDHOLD */
+
+.app-text {
+    width: 45%;
+}
