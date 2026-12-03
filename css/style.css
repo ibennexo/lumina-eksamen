@@ -631,3 +631,35 @@ img{
     line-height: 1.6;
     margin-bottom: 40px;
 }
+
+/* APP - SPECIFIKATIONER */
+
+.app-features {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+/* APP - DEN ENKELTE SPECIFIKATION */
+
+.app-feature {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* APP - IKONER */
+
+.app-feature img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+/* APP - SPECIFIKATIONSTEKST */
+
+.app-feature p {
+    font-size: var(--font-size-base);
+    font-weight: 300;
+}
